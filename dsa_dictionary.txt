@@ -5665,6 +5665,7 @@ kiapo cha sindano  -- oath by needle
 kiapo  {ki}  -- charm as protection against theft; zindiko la mahali la kuzuia wezi na waharibifu
 kiapo  {ki}  -- oath of allegiance; tendo au maneno ya kuthibitisha ukweli kwa kuapa, kasama, yamini
 kiapo  {ki}  -- oath, vow	__ 
+kiapo  {ki}  -- affidavit	__ nachukua kiapo cha maakama.
 kiapo  {ki}  -- promise to keep a secret; ahadi ya kuweka jambo siri
 kiashiria  -- locative  (gram)	__ viashiria ni maneno yanayotuonyesha watu au kitu kiko wapi.
 kiashirio  -- indicator	__ viashirio vya maendeleo ya kiuchumi.

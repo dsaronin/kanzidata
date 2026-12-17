@@ -943,7 +943,7 @@ cezayirli  -- algeria [people]
 çiçek  -- flower
 ciciş  -- nice and sweet  [person]  (slang)
 ciddi düşün  -- serious-minded?	__ 30 yaş üzeri ciddi düşünen kişiler.
-ciddi  -- serious (slang)	__ ciddi arkadaşlar
+ciddi  -- serious (slang)	__ ciddi arkadaşlar, ciddi misin?
 çiftçi  -- farmer
 çift  -- pair, couple of sth	__ sadece evli çiftler.
 çığ  -- avalanche
@@ -1686,6 +1686,7 @@ geniş  -- wide; [<> dar]	__ genişliği kadar derindir.
 -gerçekleş  -- materialize, substantiate, actualize, come true, take place
 -gerçekle  -- substantiate, verify
 gerçek  -- real, genuine	__ en çok gerçek arkadaş olmayı seviyorum. gerçek bir erkek görmek istiyorsan mesaj at.
+gerçek hayat -- real life
 -gerçek olmak  -- become real, reality	__ şimdi gerçek oldu.
 gerçekten  -- really, totally, truly, genuinely	__ seninle gerçekten bir arkadaş olmak istiyorum.
 gerdirme egzersizler  -- stretching exercises
@@ -2834,17 +2835,17 @@ kural  -- rule  (lgl)	__ dinleme kurallarını öğreniyorum.
 kurbağa  -- frog
 kurban  -- victim	__ hiç kurban yok.
 kurban  -- martyr, prey, patsy
--kur  -- build up, line up, put together	__ cümle kuruyorum.
 küre  -- globe, sphere, orb, ball
 -kürek çekmek  -- row [pull on oar]	__ akıntıya karşı kürek çekersin.
 kürek  -- oar, spade, shovel
 küresel  -- globular, global, round, spherical
 küresel ısınma  -- global warming	__ küresel ısınma, yağmurların kuzeye kaymasına neden oluyor.
+-kur  -- build up, line up, put together	__ cümle kuruyorum.
 -kur  -- establish, making, construct, erect	__ göz teması kurarak dinlerim.
 -kur  -- plant sth
 kur  -- rate; oran, sınıf, ücret	__
 kur riskini  -- currency risk	__ airbnb kur riskini üstlenir.
--kur  -- set out, set [table], establish sth, found	__ akşam yemeği için masa kuruldu.
+-kur  -- set out, set [table, alarm], establish sth, found	__ akşam yemeği için masa kuruldu.
 kursu  -- course
 -kurtar  -- salvage, bail out
 -kurtar  -- save, rescue	__ herkesi kurtaramazsın.
@@ -4555,7 +4556,7 @@ uzunluk  -- length, longness, tallness, extent	__ onu  ne kadar uzunluktadır? h
 üzüntü  -- sadness, sorrow, grief	__ aşk harika bir deneyimdir, ancak bazen üzüntüye yol açar.
 vadi  -- valley	__ pendik yaşam vadisi'nin.
 vahşi  -- wild	__ vahşi atlar.
-vakit  -- time, when, while, hour, season	__ güzel vakit.
+vakit  -- time, when, while, hour, season	__ güzel vakit. kaça kadar vaktin var?
 vali  -- governor
 valilik  -- governorship administration
 vallaha  -- 《i swear》	__ vallaha billaha [no way i swear]
@@ -6748,4 +6749,13 @@ bölüm  -- episode [tv series]	__ dizinin yeni bölümü vardı.
 nerede kaldın  -- where have you been?
 vallahi billahi bilmiyorum  -- well i don't know
 sıra sende!  -- it's your turn!
+-yeni başlamak  -- just started
+süper olur!  -- that would be great!
+gündüz  -- daytime
+-derse girmek  -- attend class
+öğle arası  -- lunch break
+-dinlen  -- rest
+zaman geçiyor  -- time is running out
+geceleri  -- at night
+-alarm kurmak  -- set alarm
 
