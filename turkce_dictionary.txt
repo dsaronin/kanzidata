@@ -1887,7 +1887,6 @@ hafta içi  -- weekday, mid-week	__ hafta içi izinliyim bir gün.
 haftalık  -- weekly
 hafta ortası  -- midweek
 hafta sonu  -- weekend
-haftasonu  -- weekend
 hafta  -- week
 hak {hakki}  -- right, truth; god
 hakikaten  -- really
@@ -2406,7 +2405,8 @@ kalıp  -- pattern, template, mould, model, stencil
 -kal {kalır}  -- stay at	__
 kalkış  -- departure, take-off  [<> varış]
 kalkış  -- takeoff	__ kalkış ve iniş sürelerinde.
--kalk  -- wake, depart	__ hala yataktayım ve daha şimdi kalktım.
+-kalk  -- wake	__ hala yataktayım ve daha şimdi kalktım.
+-kalk  -- depart	__ 
 -kalk  -- get up, stand up  [ablat]	__ ayağa kalktım. ben yataktan kalkıyorum.
 kalma  -- stay, staying, remaining; ziyaret, ikamet, durma, oturma	__ benim bir beklentim kalmadı artık sadece onun dönmesini bekleyeceğim.
 kalp {ler}  -- heart, cardiac	__ kalbim kırıldı.
@@ -4574,6 +4574,7 @@ varsa  -- if have ...
 varsa  -- if there is...
 varsayalım  -- supposing  (conj)
 -var {varır}  -- complete, reach, attain sth, get to swh	__ bizim eve varırsa haber ver.
+-var  -- arrive
 vatandaş  -- citizen [vatan+daş]
 vatansever  -- patriot, patriotic
 vay!  -- wow!  (expl)
@@ -5936,10 +5937,8 @@ vites  -- gear
 yavrum  -- my little one
 -sürükle  -- drag, nudge
 dönem  -- semester
-hafta sonları  -- weekends
 -yemek yimek  -- have dinner
 bugünlerde  -- lately, these days
--ödev yapmak  -- do homework
 -telefon çalmak  -- make phone call
 okul servisi  -- school bus
 -beslenme hazırlamak  -- prepare a meal
@@ -6758,4 +6757,6 @@ gündüz  -- daytime
 zaman geçiyor  -- time is running out
 geceleri  -- at night
 -alarm kurmak  -- set alarm
+ikimiz için  -- for both of us	__ ben şimdi ikimiz için kahve yapıyorum.
+-hesabı ödemek  -- pay bill	__ çay içtikten sonra hesabı ödüyorum.
 
