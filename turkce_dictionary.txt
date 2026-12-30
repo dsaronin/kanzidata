@@ -3058,7 +3058,7 @@ mevki  -- class, rank
 mevsim  -- season
 meyve  -- fruit
 meyve suları  -- fruit juices
-meze  -- tapas  (fd)
+meze  -- tapas; appetizers  (fd)	__ zeytinyağlı meze.
 -mezun olmak  -- graduate	__ mühendislikten mezun oluyorum.
 mide  -- stomach, abdomen	__ mide kasları göstermeye çalışır.
 midye dolma  -- stuffed mussels  (fd)
@@ -3401,6 +3401,7 @@ oynat  -- play [recording]  (tech)
 oyuncak  -- toy, plaything, trinket	__ ben kimsenin oyuncagi degilim.
 oyuncu  -- actor, player	__ şu kadın profesyonel bir oyuncu.
 oyun  -- game [play]	__ oyun oynamaya başlamış.
+oyun  -- drama, play
 oyun konsollar  -- gaming consoles
 oyun kumandası  -- gamepad  (tech)
 -oyun oynamak  -- play a game	__ oyun oynamaya başlamış.
@@ -4840,8 +4841,8 @@ yıldırım  -- lightning
 yıldırım orduları  -- strike force, lightening brigade [?]
 yıldız  -- star
 yılkı atı  -- jade
-yil  -- year
 yıl  -- year
+yıllık  -- annual, yearly, per annum
 -yıl {yılar}  -- flinch
 yine de  -- still, yet, though	__ tam hatırlamıyorum yine de.
 yine de  -- though  (conj)
@@ -5943,7 +5944,8 @@ bugünlerde  -- lately, these days
 okul servisi  -- school bus
 -beslenme hazırlamak  -- prepare a meal
 -cevapla  -- answer
--kahvaltı etmek  -- have breakfast
+-kahvaltı etmek  -- have breakfast [dated, literary]
+-kahvaltı yapmak  -- do breakfast 
 -sipariş vermek  -- order
 -sipariş etmek  -- order
 -temizlik yapmak  -- clean
@@ -6759,4 +6761,12 @@ geceleri  -- at night
 -alarm kurmak  -- set alarm
 ikimiz için  -- for both of us	__ ben şimdi ikimiz için kahve yapıyorum.
 -hesabı ödemek  -- pay bill	__ çay içtikten sonra hesabı ödüyorum.
+yöresel ürünler  -- local products
+teleferik  -- cable car
+-yola çıkmak  -- hit the road
+en yakın arkadaşım  -- my best friend	__ en yakın arkadaşım ile kış tatilinde bursa’ya gidiyoruz. 
+-acık  -- get hungry	__ kayak yaptıktan sonra acıkıyoruz.
+iskender kebab  -- iskender style kebab (fd)
+ertesi gün  -- next day, following day	__ ertesi gün istanbul'a dönmeden önce.
+gar  -- station, depot, terminal
 
